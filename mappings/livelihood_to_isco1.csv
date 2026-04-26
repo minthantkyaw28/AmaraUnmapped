@@ -1,0 +1,26 @@
+# Source: IOM Myanmar Rapid Assessment of Displacement (2021-2024); UNHCR Myanmar livelihood surveys
+# URL: https://displacement.iom.int/datasets/myanmar-displacement-data
+# Secondary: https://data.unhcr.org/en/country/mmr
+# Accessed: 2026-04-26
+# License: Public domain (IOM/UNHCR open data)
+# Note: Maps IOM/UNHCR Myanmar livelihood category strings to ISCO-08 1-digit major group integer.
+# These categories appear in IOM DTM displacement tracking matrix for Myanmar.
+livelihood_category,livelihood_description,isco08_major,isco08_major_label,notes
+agriculture_farming,Subsistence and commercial farming,6,Skilled Agricultural Forestry and Fishery Workers,Dominant in Sagaing and Chin states
+casual_labor,General casual daily labor,9,Elementary Occupations,Most common in IDP camp surveys
+trade_small_business,Small traders and market vendors,5,Services and Sales Workers,Prominent in Rakhine and Kayah
+garment_textile,Garment and textile factory workers,8,Plant and Machine Operators and Assemblers,Concentrated in industrial zones near Yangon; destination sector in Mae Sot Thailand
+construction_labor,Construction site workers,7,Craft and Related Trades Workers,
+domestic_service,Domestic workers and housekeepers,5,Services and Sales Workers,
+healthcare_worker,Nurses doctors medical staff,2,Professionals,
+teacher_educator,School and university teachers,2,Professionals,
+government_civil_service,Government administrators,1,Managers,
+skilled_trade,Electricians mechanics carpenters,7,Craft and Related Trades Workers,
+transport_driver,Truck bus motorcycle taxi drivers,8,Plant and Machine Operators and Assemblers,
+fishing,Fishing and aquaculture,6,Skilled Agricultural Forestry and Fishery Workers,Prominent in Rakhine coastal areas
+mining_extraction,Jade and gem mining workers,7,Craft and Related Trades Workers,Kachin and Shan states; less represented in primary origin units
+it_technology,IT and software workers,2,Professionals,Mostly urban Yangon; some internal displacement to border towns
+food_processing,Food processing plant workers,8,Plant and Machine Operators and Assemblers,
+retail_sales,Shop workers and market stall operators,5,Services and Sales Workers,
+security_guard,Private security and guard services,3,Technicians and Associate Professionals,
+unknown_unemployed,Unknown or unemployed at time of displacement,9,Elementary Occupations,Coded as ISCO 9 per IOM convention for unknown livelihood

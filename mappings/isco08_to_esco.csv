@@ -1,0 +1,17 @@
+# Source: ESCO API + ILO ISCO-08 reference
+# URL: https://ec.europa.eu/esco/api/
+# Secondary: https://www.ilo.org/public/english/bureau/stat/isco/isco08/
+# Accessed: 2026-04-26
+# License: CC BY 4.0 (ESCO); Public domain (ILO)
+# Note: Maps ISCO-08 1-digit major group to ESCO top-level concept URI and label.
+isco08_major,isco08_label,esco_uri,esco_label,notes
+1,Managers,http://data.europa.eu/esco/isco/C1,Managers,Direct correspondence
+2,Professionals,http://data.europa.eu/esco/isco/C2,Professionals,Direct correspondence
+3,Technicians and Associate Professionals,http://data.europa.eu/esco/isco/C3,Technicians and associate professionals,Direct correspondence
+4,Clerical Support Workers,http://data.europa.eu/esco/isco/C4,Clerical support workers,Direct correspondence
+5,Services and Sales Workers,http://data.europa.eu/esco/isco/C5,Services and sales workers,Direct correspondence
+6,Skilled Agricultural Forestry and Fishery Workers,http://data.europa.eu/esco/isco/C6,Skilled agricultural forestry and fishery workers,Direct correspondence
+7,Craft and Related Trades Workers,http://data.europa.eu/esco/isco/C7,Craft and related trades workers,Direct correspondence
+8,Plant and Machine Operators and Assemblers,http://data.europa.eu/esco/isco/C8,Plant and machine operators and assemblers,Direct correspondence
+9,Elementary Occupations,http://data.europa.eu/esco/isco/C9,Elementary occupations,Direct correspondence
+0,Armed Forces Occupations,http://data.europa.eu/esco/isco/C0,Armed forces occupations,Direct correspondence

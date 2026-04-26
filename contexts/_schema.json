@@ -1,0 +1,120 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "amara-unmapped-context-schema",
+  "title": "AmaraUnmappedContext",
+  "type": "object",
+  "required": [
+    "context_id", "display_name", "language", "ui_strings_locale",
+    "origin", "host_countries", "isco_mapping", "automation_calibration",
+    "opportunity_types", "data_sources", "econometric_signals_to_surface",
+    "timeline_anchor_events"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "context_id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "display_name": { "type": "string" },
+    "language": { "type": "string", "minLength": 2, "maxLength": 5 },
+    "ui_strings_locale": { "type": "string" },
+    "origin": {
+      "type": "object",
+      "required": ["country_iso3", "subnational_geojson", "primary_origin_units"],
+      "additionalProperties": false,
+      "properties": {
+        "country_iso3": { "type": "string", "pattern": "^[A-Z]{3}$" },
+        "subnational_geojson": { "type": "string" },
+        "primary_origin_units": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        }
+      }
+    },
+    "host_countries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["iso3", "name", "lat", "lng", "absorbing_sectors"],
+        "additionalProperties": false,
+        "properties": {
+          "iso3": { "type": "string", "pattern": "^[A-Z]{3}$" },
+          "name": { "type": "string" },
+          "lat": { "type": "number", "minimum": -90, "maximum": 90 },
+          "lng": { "type": "number", "minimum": -180, "maximum": 180 },
+          "absorbing_sectors": {
+            "type": "array",
+            "items": { "type": "string" },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "isco_mapping": {
+      "type": "object",
+      "required": ["target_taxonomy", "isco_to_target"],
+      "additionalProperties": false,
+      "properties": {
+        "target_taxonomy": { "type": "string", "enum": ["ESCO", "O*NET", "ISCO-08"] },
+        "isco_to_target": { "type": "string" }
+      }
+    },
+    "automation_calibration": {
+      "type": "object",
+      "required": ["base_dataset", "lmic_adjustment", "multiplier_by_isco_major", "rationale"],
+      "additionalProperties": false,
+      "properties": {
+        "base_dataset": { "type": "string" },
+        "lmic_adjustment": { "type": "string" },
+        "multiplier_by_isco_major": {
+          "type": "object",
+          "required": ["1","2","3","4","5","6","7","8","9"],
+          "additionalProperties": false,
+          "properties": {
+            "1": { "type": "number" }, "2": { "type": "number" },
+            "3": { "type": "number" }, "4": { "type": "number" },
+            "5": { "type": "number" }, "6": { "type": "number" },
+            "7": { "type": "number" }, "8": { "type": "number" },
+            "9": { "type": "number" }
+          }
+        },
+        "rationale": { "type": "string" }
+      }
+    },
+    "opportunity_types": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "data_sources": {
+      "type": "object",
+      "required": ["flows", "events", "wages", "informality", "returns_to_education", "skills_profile"],
+      "properties": {
+        "flows": { "type": "string" },
+        "events": { "type": "string" },
+        "wages": { "type": "string" },
+        "informality": { "type": "string" },
+        "returns_to_education": { "type": "string" },
+        "skills_profile": { "type": "string" }
+      }
+    },
+    "econometric_signals_to_surface": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "timeline_anchor_events": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["date", "label", "severity"],
+        "additionalProperties": false,
+        "properties": {
+          "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "label": { "type": "string" },
+          "severity": { "type": "string", "enum": ["critical", "high", "medium", "low"] }
+        }
+      }
+    }
+  }
+}

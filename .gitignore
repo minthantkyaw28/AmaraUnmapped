@@ -1,0 +1,14 @@
+node_modules/
+__pycache__/
+.venv/
+data/raw/*.csv
+data/raw/*.json
+# Allow committed pre-ingested parquet in data/processed/
+data/raw/*.parquet
+# Exclude any parquet outside processed/ dir
+*.parquet
+!data/processed/*.parquet
+.env
+.env.local
+dist/
+build/

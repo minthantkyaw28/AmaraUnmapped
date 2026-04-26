@@ -1,0 +1,121 @@
+{
+  "context_id": "myanmar-asean",
+  "display_name": "Myanmar \u2192 ASEAN",
+  "language": "en",
+  "ui_strings_locale": "en-US",
+  "origin": {
+    "country_iso3": "MMR",
+    "subnational_geojson": "geo/myanmar_states.geojson",
+    "primary_origin_units": ["Rakhine", "Sagaing", "Chin", "Kayah", "Kayin"]
+  },
+  "host_countries": [
+    {
+      "iso3": "THA",
+      "name": "Thailand",
+      "lat": 13.75,
+      "lng": 100.52,
+      "absorbing_sectors": ["garment_manufacturing", "agriculture", "construction", "domestic_care"]
+    },
+    {
+      "iso3": "BGD",
+      "name": "Bangladesh",
+      "lat": 23.72,
+      "lng": 90.41,
+      "absorbing_sectors": ["agriculture", "informal_services", "construction"]
+    },
+    {
+      "iso3": "MYS",
+      "name": "Malaysia",
+      "lat": 3.14,
+      "lng": 101.69,
+      "absorbing_sectors": ["palm_oil_agriculture", "construction", "manufacturing", "domestic_care"]
+    },
+    {
+      "iso3": "IND",
+      "name": "India",
+      "lat": 28.61,
+      "lng": 77.21,
+      "absorbing_sectors": ["agriculture", "informal_services", "construction"]
+    },
+    {
+      "iso3": "USA",
+      "name": "United States",
+      "lat": 38.90,
+      "lng": -77.04,
+      "absorbing_sectors": ["professional_services", "healthcare", "retail"]
+    },
+    {
+      "iso3": "GBR",
+      "name": "United Kingdom",
+      "lat": 51.51,
+      "lng": -0.13,
+      "absorbing_sectors": ["healthcare", "hospitality", "retail"]
+    }
+  ],
+  "isco_mapping": {
+    "target_taxonomy": "ISCO-08",
+    "isco_to_target": "mappings/isco08_to_onet.csv"
+  },
+  "automation_calibration": {
+    "base_dataset": "frey_osborne_2013",
+    "lmic_adjustment": "ilo_task_content_indices",
+    "multiplier_by_isco_major": {
+      "1": 0.80,
+      "2": 0.90,
+      "3": 0.90,
+      "4": 1.05,
+      "5": 1.10,
+      "6": 0.95,
+      "7": 1.05,
+      "8": 1.10,
+      "9": 1.15
+    },
+    "rationale": "Myanmar's informal economy (>70% of employment pre-coup) means task routinization is higher than Frey-Osborne's US baseline suggests for ISCO 4-9. Absorbing sectors in Thailand (garment) and Malaysia (palm oil) are among the most automation-exposed globally. ISCO 9 multiplier 1.15 reflects Mae Sot garment factory context — sewing machine operators face 0.79 base score x 1.15 = 0.91 adjusted. ISCO 1-3 multiplier below 1.0 because Myanmar professionals face severe credential non-recognition in ASEAN hosts, reducing their effective automation exposure relative to formally recognized workers. Note: Myanmar is not in World Bank STEP survey, so calibration is weaker than Ukraine context. DATA_GAP: ILO task content indices for Myanmar derived from regional ASEAN proxies."
+  },
+  "opportunity_types": ["informal_employment", "gig", "training_pathway", "formal_employment"],
+  "data_sources": {
+    "flows": "unhcr_refugee_data_finder",
+    "events": "acled",
+    "wages": "ilostat",
+    "informality": "ilostat_informal_employment",
+    "returns_to_education": "world_bank_wdi",
+    "skills_profile": "iom_myanmar_livelihood_surveys"
+  },
+  "econometric_signals_to_surface": [
+    "sector_wage_growth_pre_post_shock",
+    "informal_employment_share_change",
+    "returns_to_education_collapse"
+  ],
+  "timeline_anchor_events": [
+    {
+      "date": "2021-02-01",
+      "label": "Military coup — Tatmadaw seizes power",
+      "severity": "critical"
+    },
+    {
+      "date": "2021-03-27",
+      "label": "Armed Forces Day massacres — mass flight begins",
+      "severity": "critical"
+    },
+    {
+      "date": "2021-09-01",
+      "label": "Sagaing resistance ramps — NUG declares defensive war",
+      "severity": "high"
+    },
+    {
+      "date": "2023-10-27",
+      "label": "Operation 1027 — Three Brotherhood Alliance offensive",
+      "severity": "critical"
+    },
+    {
+      "date": "2024-02-10",
+      "label": "Conscription law announced — youth flight accelerates",
+      "severity": "high"
+    },
+    {
+      "date": "2024-06-01",
+      "label": "Rakhine front escalates — coastal displacement surge",
+      "severity": "high"
+    }
+  ]
+}

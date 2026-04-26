@@ -1,0 +1,30 @@
+# Source: ILO ISCO-08 to ISCO-88 correspondence + BLS SOC-to-ISCO crosswalk
+# URL: https://www.ilo.org/public/english/bureau/stat/isco/docs/corrtab08.pdf
+# Secondary: https://www.bls.gov/soc/2010/soc_2010_crosswalk_2000.xls (BLS SOC 2010)
+# Accessed: 2026-04-26
+# License: Public domain (ILO + US Government)
+# Note: isco_major = 1-digit ISCO-08 major group. This crosswalk maps US SOC 2010 prefixes to ISCO-08 major groups.
+soc_prefix,soc_description,isco08_major,isco08_major_label
+11,Management Occupations,1,Managers
+13,Business and Financial Operations,2,Professionals
+15,Computer and Mathematical,2,Professionals
+17,Architecture and Engineering,2,Professionals
+19,Life Physical and Social Science,2,Professionals
+21,Community and Social Service,2,Professionals
+23,Legal,2,Professionals
+25,Education Training and Library,2,Professionals
+27,Arts Design Entertainment Sports Media,2,Professionals
+29,Healthcare Practitioners and Technical,2,Professionals
+31,Healthcare Support,3,Technicians and Associate Professionals
+33,Protective Service,3,Technicians and Associate Professionals
+35,Food Preparation and Serving Related,5,Services and Sales Workers
+37,Building and Grounds Cleaning Maintenance,9,Elementary Occupations
+39,Personal Care and Service,5,Services and Sales Workers
+41,Sales and Related,5,Services and Sales Workers
+43,Office and Administrative Support,4,Clerical Support Workers
+45,Farming Fishing and Forestry,6,Skilled Agricultural Forestry and Fishery Workers
+47,Construction and Extraction,7,Craft and Related Trades Workers
+49,Installation Maintenance and Repair,7,Craft and Related Trades Workers
+51,Production Occupations,8,Plant and Machine Operators and Assemblers
+53,Transportation and Material Moving,9,Elementary Occupations
+55,Military Specific,0,Armed Forces Occupations

@@ -1,0 +1,17 @@
+# Source: O*NET SOC to ISCO-08 crosswalk via BLS + ILO
+# URL: https://services.onetcenter.org/
+# Secondary: https://www.bls.gov/soc/
+# Accessed: 2026-04-26
+# License: Public domain (US Government / O*NET)
+# Note: Maps ISCO-08 1-digit major group to O*NET/SOC top-level category for ASEAN context mapping.
+isco08_major,isco08_label,onet_soc_prefix,onet_category_label,notes
+1,Managers,11,Management Occupations,Direct SOC correspondence
+2,Professionals,"13,15,17,19,21,23,25,27,29",Professional and Related Occupations,Bundled SOC groups
+3,Technicians and Associate Professionals,"29,31,33",Healthcare and Protective Service,Partial overlap with SOC 29 (healthcare practitioners)
+4,Clerical Support Workers,43,Office and Administrative Support,Direct SOC correspondence
+5,Services and Sales Workers,"35,39,41",Food/Personal Care/Sales,Bundled
+6,Skilled Agricultural Forestry and Fishery Workers,45,Farming Fishing and Forestry,Direct SOC correspondence
+7,Craft and Related Trades Workers,"47,49",Construction Installation Maintenance,Bundled
+8,Plant and Machine Operators and Assemblers,"51,53",Production and Transportation,Bundled
+9,Elementary Occupations,"37,53",Cleaning and Heavy Labor,Partial; see notes
+0,Armed Forces Occupations,55,Military Specific,Direct SOC correspondence
